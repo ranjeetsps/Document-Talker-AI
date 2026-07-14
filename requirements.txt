@@ -1,0 +1,14 @@
+langchain
+langchain-openai
+langchain-community
+langchainhub
+black
+python-dotenv
+langchain-core
+pandas
+openpyxl
+streamlit
+langchain-pinecone
+textblob
+youtube-transcript-api
+pytube
